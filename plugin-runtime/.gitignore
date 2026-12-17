@@ -1,0 +1,6 @@
+web-host/node_modules/
+web-host/dist/
+web-host/package-lock.json
+*.log
+.DS_Store
+Thumbs.db
