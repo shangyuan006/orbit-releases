@@ -8,7 +8,7 @@
 
 ## 下载与安装
 
-- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.5.0`）
+- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.5.1`）
 - **系统要求**：Android 12（API 31）及以上
 - **守护进程兼容**：Paseo Daemon `0.13.x – 0.21.x`（已同步至 `v0.21.6` 协议与移动端交互体验，含顶层 `agent_attention_required` / `clear_agent_attention` 完成未读双向同步、插件实时热同步与二进制插件 RPC）
 - **完整性校验**：每个 Release 均附带 `.sha256` 校验文件及正文 `SHA-256` 摘要
@@ -41,7 +41,7 @@
   - 键入 `#` 呼出角色浮层，支持已有会话跨供应商角色暂存自动切换，并支持在**单条消息中提及多个 `#` 角色自动派发并行子代理**（智能跳过代码块、标题与链接锚点），用户气泡下方整洁展示角色徽章；
   - 「子代理」面板升级搜索、全部/进行中/已完成/失败筛选芯片与状态分组卡片，呈现角色状态机器人头像、耗时、模型与分支信息。
 - **富文本、原生看图、多线路翻译与工程化时间线**：
-  - 离线原生渲染 **Markdown、GFM 表格、LaTeX 数学公式、多语言代码语法高亮、Mermaid 图表与 Generative UI（OpenUI）**，单选问答与表单支持**双击快速确认**；
+  - 离线原生渲染 **Markdown、GFM 表格、LaTeX 数学公式、多语言代码语法高亮、Mermaid 图表与 Generative UI（OpenUI）**，单选问答与表单支持**双击快速确认**；全场景自动识别裸 `http/https/www`、`<url>` 与用户气泡链接，支持一键直达系统默认浏览器（偏好设置可切换是否先弹窗确认）；
   - 全入口支持最高 **25 MB 原生可缩放看图**（双指 1x–5x 缩放、双击定位缩放、Android 12+ ImageDecoder 自动矫正 EXIF 旋转、兼容 HEIC/HEIF/AVIF/BMP、支持工作区外本地图片安全拉取并拦截 UNC 网络路径与敏感目录）；
   - 运行中工具调用/思考过程默认平铺展示，结束后自动折叠为紧凑摘要；支持吸顶问题条防抖跳转、右侧轮次刻度导航、子代理时间线下钻、归档保护与 7 秒撤销；
   - 内置 AI 回复 / 思考过程 / 子代理 / Skills 中文翻译，支持 MyMemory、Google 4 线路防风控回退，以及可选**自定义 OpenAI 兼容翻译接口**（DeepSeek、硅基流动、火山方舟、阿里云百炼、Gemini、OpenAI、Ollama 等，API Key 经 Android Keystore 加密存储）。
@@ -57,7 +57,7 @@
 - **文件、压缩包预览、终端与 Git 工具链**：
   - 远程文件浏览器与在线代码编辑器：支持条件缓存、`.gitignore` 灰显、**2 MB 文本/代码预览**、**8 MB HTML/SVG 沙箱预览**、**25 MB 图片预览**、**25 MB 压缩包免下载安全预览**（支持 `zip` / `tar` / `tar.gz` / `tgz` / `jar` 目录浏览与文本条目预览，严格防路径穿越与软链逃逸，退出自动清缓存）、**50 MB 分块流式零截断下载**（原子落盘防残缺），以及上传/新建/重命名/删除；
   - 沙箱隔离的离线 **xterm.js 多会话终端**（针对移动端触控与虚拟键盘深度适配，支持主题随动/反色显示）；
-  - **Git Diff / Commit / Push** 变更审查面板、**Skills 技能中心**（支持中文搜索与简介翻译）、**主机插件在线管理与更新**、**跨主机 CLI 工具与 Paseo Daemon 一键升级**，以及 **定时任务（Schedule，支持「AI 帮我建」自然语言起草）与心跳监控**。
+  - **Git Diff / Commit / Push** 变更审查面板、**Skills 技能中心**（支持中文搜索与简介翻译）、**主机插件在线管理与更新**、**跨主机 CLI 工具与 Paseo Daemon 一键升级**（官方原版 Paseo 矢量图标，自动识别桌面端托管并收敛为「桌面端自更新」），以及 **定时任务（Schedule，支持「AI 帮我建」自然语言起草）与心跳监控**。
 - **远程桌面联动**：原生集成 **网易 UU 远程**（授权绑定、全屏、小窗 PiP、平板分屏）以及 **RustDesk / Moonlight** 唤起。
 
 ### 4. 「Token 统计」、AI 账单分享卡与「剩余额度」仪表盘
