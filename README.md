@@ -8,7 +8,7 @@
 
 ## 下载与安装
 
-- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.5.3`）
+- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.5.4`）
 - **系统要求**：Android 12（API 31）及以上
 - **守护进程兼容**：Paseo Daemon `0.13.x – 0.21.x`（已同步至 `v0.21.6` 协议与移动端交互体验，含顶层 `agent_attention_required` / `clear_agent_attention` 完成未读双向同步、插件实时热同步与二进制插件 RPC）
 - **完整性校验**：每个 Release 均附带 `.sha256` 校验文件及正文 `SHA-256` 摘要
@@ -41,8 +41,8 @@
   - 键入 `#` 呼出角色浮层，支持已有会话跨供应商角色暂存自动切换，并支持在**单条消息中提及多个 `#` 角色自动派发并行子代理**（智能跳过代码块、标题与链接锚点），用户气泡下方整洁展示角色徽章；
   - 「子代理」面板升级搜索、全部/进行中/已完成/失败筛选芯片与状态分组卡片，呈现角色状态机器人头像、耗时、模型与分支信息。
 - **富文本、原生看图、多线路翻译与工程化时间线**：
-  - 离线原生渲染 **Markdown、GFM 表格、LaTeX 数学公式、多语言代码语法高亮、Mermaid 图表与 Generative UI（OpenUI）**，单选问答与表单支持**双击快速确认**；全场景自动识别裸 `http/https/www`、`<url>` 与用户气泡链接，支持一键直达系统默认浏览器（偏好设置可切换是否先弹窗确认）；
-  - 全入口支持最高 **25 MB 原生可缩放看图与全屏图集**（1x 横滑切图、按真实宽高比计算缩放平移边界可拖至四角边缘、双指 1x–5x 与双击锚点缩放、48 MB 缓存共享与单飞去重/前后 2 张静默预取、Android 12+ ImageDecoder 自动矫正 EXIF 旋转、兼容 HEIC/HEIF/AVIF/BMP，并拦截 UNC 网络路径与敏感目录）；
+  - 离线原生渲染 **Markdown、GFM 表格、LaTeX 数学公式、多语言代码语法高亮、Mermaid 图表与 Generative UI（OpenUI）**，单选问答与表单支持**双击快速确认**；全场景自动识别裸 `http/https/www`、`<url>` 与用户气泡链接，支持一键直达系统默认浏览器（偏好设置可切换是否先弹窗确认），正文与 Markdown 表格内的本地图片/文件/目录链接支持点击直达全屏看图、文件查看器或目录定位；
+  - 全入口支持最高 **25 MB 原生可缩放看图与全屏图集**（1x 横滑切图、按真实宽高比计算缩放平移边界可拖至四角边缘、双指 1x–5x 与双击锚点缩放、48 MB 缓存共享与单飞去重/前后 2 张静默预取、Android 12+ ImageDecoder 自动矫正 EXIF 旋转、兼容 HEIC/HEIF/AVIF/BMP，表格图片自动纳入会话图集，全屏看图器与会话内联图片均支持长按快捷菜单、按魔数精准匹配格式保存到相册/分享，并拦截 UNC 网络路径与敏感目录）；
   - 运行中工具调用/思考过程默认平铺展示，结束后自动折叠为紧凑摘要；支持吸顶问题条防抖跳转、右侧轮次刻度导航、子代理时间线下钻、归档保护与 7 秒撤销；
   - 内置 AI 回复 / 思考过程 / 子代理 / Skills 中文翻译，支持 MyMemory、Google 4 线路防风控回退，以及可选**自定义 OpenAI 兼容翻译接口**（DeepSeek、硅基流动、火山方舟、阿里云百炼、Gemini、OpenAI、Ollama 等，API Key 经 Android Keystore 加密存储）。
 - **多模态与流畅输入体验**：
