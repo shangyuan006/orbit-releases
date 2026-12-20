@@ -8,7 +8,7 @@
 
 ## 下载与安装
 
-- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.6.0`）
+- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.6.1`）
 - **系统要求**：Android 12（API 31）及以上
 - **守护进程兼容**：Paseo Daemon `0.13.x – 0.21.x`（已同步至 `v0.21.6` 协议与移动端交互体验，含顶层 `agent_attention_required` / `clear_agent_attention` 完成未读双向同步、插件实时热同步与二进制插件 RPC）
 - **完整性校验**：每个 Release 均附带 `.sha256` 校验文件及正文 `SHA-256` 摘要
@@ -73,7 +73,7 @@
 
 ### 6. 个性化、稳定性与诊断反馈
 - 支持浅色 / 深色（真暗黑液态玻璃质感）/ 跟随系统主题、极简高对比胶囊开关、自定义 3–5 格底部导航栏、会话底栏「显示 / 隐藏 / 自动隐藏」三档模式、桌面小组件与快捷方式；
-- 内置时间线超大消息安全裁剪与 SQLite CursorWindow 超限闪退自动自愈；
+- 内置长会话时间线安全分批快照读取（防 SQLite CursorWindow 超限与并发竞态）、历史分页脱节自动重对齐与单条超大消息精准裁剪保护；
 - 支持前台**摇一摇截屏反馈**、一键打包脱敏诊断日志与最近 5 条脱敏崩溃历史留存（检测到崩溃时反馈弹窗默认勾选摘要）；
 - 「设置 → 更新记录」内置完整历史版本日志并支持富文本清晰阅读。
 
