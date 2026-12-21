@@ -8,7 +8,7 @@
 
 ## 下载与安装
 
-- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.6.2`）
+- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.7.0`）
 - **系统要求**：Android 12（API 31）及以上
 - **守护进程兼容**：Paseo Daemon `0.13.x – 0.21.x`（已同步至 `v0.21.6` 协议与移动端交互体验，含顶层 `agent_attention_required` / `clear_agent_attention` 完成未读双向同步、插件实时热同步与二进制插件 RPC）
 - **完整性校验**：每个 Release 均附带 `.sha256` 校验文件及正文 `SHA-256` 摘要
