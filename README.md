@@ -8,9 +8,9 @@
 
 ## 下载与安装
 
-- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.12.2`）
+- **最新正式版**：前往 [Releases 页面](https://github.com/shangyuan006/orbit-releases/releases/latest) 下载 `Orbit-v*-release.apk`（当前最新：`v2.13.1`）
 - **系统要求**：Android 12（API 31）及以上
-- **守护进程兼容**：Paseo Daemon `0.13.x – 0.22.x`（已完整深度对齐至 `v0.22.3` 协议与移动端体验，支持无项目独立工作区、工作区归档与项目移除风险预检、守护进程排队消息插队与撤回、主机已连接客户端实时审计、插件通知与必需标记、Provider 子代理归档与主会话解档、External MCP Server 全量管理与 OAuth 2.1 手机端审批、实时全双工语音通话、完成未读双向同步、插件热同步与二进制插件 RPC）
+- **守护进程兼容**：Paseo Daemon `0.13.x – 0.22.x`（已完整深度对齐至 `v0.22.4` 协议与移动端体验，支持无项目独立工作区、工作区归档与项目移除风险预检、守护进程排队消息插队与撤回、主机已连接客户端实时审计、插件通知与必需标记、Provider 子代理归档与主会话解档、External MCP Server 全量管理与 OAuth 2.1 手机端审批、实时全双工语音通话、完成未读双向同步、插件热同步与二进制插件 RPC）
 - **完整性校验**：每个 Release 均附带 `.sha256` 校验文件及正文 `SHA-256` 摘要
 
 ### 应用内一键更新
