@@ -1,0 +1,28 @@
+# 复制为 wrangler.toml 后再按需修改；请勿将真实 Token/Secret 写入此文件。
+# 部署前需通过 `npx wrangler secret put FEEDBACK_GITHUB_TOKEN` 注入细粒度 PAT（Issues: Read and write）。
+name = "orbit-feedback-relay"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# 可选：若启用截图托管（/feedback/with-images 与 /images/v1/*），取消下方 R2 绑定注释
+# [[r2_buckets]]
+# binding = "FEEDBACK_IMAGES"
+# bucket_name = "orbit-feedback-images"
+
+[vars]
+FEEDBACK_REPO = "shangyuan006/orbit-releases"
+FEEDBACK_LABEL = "in-app-feedback"
+FEEDBACK_MAINTAINER_IDS = "86616346"
+FEEDBACK_TRIAGE_BOT_ID = "41898282"
+# 强烈建议绑定自定义 HTTPS 域名，避免部分地区 *.workers.dev 连通性波动；未配置时自动禁用图片上传
+FEEDBACK_PUBLIC_ORIGIN = "https://feedback.example.com"
+FEEDBACK_ADDRESS_HOUR_LIMIT = "10"
+FEEDBACK_GLOBAL_HOUR_LIMIT = "80"
+FEEDBACK_GLOBAL_DAY_LIMIT = "600"
+FEEDBACK_REPLY_READ_HOUR_LIMIT = "60"
+FEEDBACK_IMAGE_UPLOAD_HOUR_LIMIT = "12"
+FEEDBACK_IMAGES_DISABLED = "0"
+FEEDBACK_IMAGE_MONTHLY_MAX_COUNT = "1500"
+FEEDBACK_IMAGE_MONTHLY_MAX_BYTES = "524288000"
+FEEDBACK_IMAGE_ORIGIN_READS_PER_MIN = "60"
+FEEDBACK_IMAGE_ORIGIN_READS_PER_DAY = "2000"
